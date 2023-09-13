@@ -46,8 +46,9 @@ Pirate Games
 [PokeParadox](https://github.com/pokeparadox)
 
 ## Special Thanks 
-[WolfWinnie](https://www.twitch.tv/wolfwinnie) and [RubixPrism](https://www.twitch.tv/rubixprism)
+* [WolfWinnie](https://www.twitch.tv/wolfwinnie)  
+* [RubixPrism](https://www.twitch.tv/rubixprism)
 
 ## Powered by 
-[GodotEngine](https://godotengine.org/)
-[Gift](https://github.com/issork/gift)
+* [GodotEngine](https://godotengine.org/)
+* [Gift](https://github.com/issork/gift)
