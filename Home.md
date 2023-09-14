@@ -1,7 +1,10 @@
 Welcome to the SoundBox GD wiki!
 
+![FeatureImageAndroidSoundBoxGD](https://github.com/pokeparadox/SoundBoxGd/assets/816975/62f770b4-6950-4353-be5c-73a482fe8da3)
+
 # About
 SoundBox GD is a soundboard application with Twitch chat support which is configured using the file browser of the OS.
+
 
 # Usage
 ## SoundBox GD editable files
