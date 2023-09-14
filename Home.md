@@ -7,8 +7,8 @@ SoundBox GD is a soundboard application with Twitch chat support which is config
 ## SoundBox GD editable files
 A **SoundBoxGD** folder will be created in your **Documents** folder
 * Linux - /home/[USER]/Documents/SoundBoxGD
-* Windows - Documents
-* Android - InternalStorage/Documents
+* Windows - Documents\SoundBoxGD
+* Android - InternalStorage/Documents/SoundBoxGD
 
 In here there will be a subfolder **soundboxes**. The folders you create within **soundboxes** group together your sound buttons.
 
@@ -17,7 +17,6 @@ A Sound Box is a group of Buttons that can trigger a sound and/or a Twitch chat 
 Create a new folder in the **soundboxes** folder with your file manager the name of the folder will be used as the name of the Sound Box in the app.
 
 ## Creating a SFX Button
-Create a **buttons** sub-folder within one of your Sound Box folders
 Inside of this folder, create a new folder and give it a name. The name given will be the name displayed as the button text in the App.
 Copy an **mp3** or **wav** sound file into your newly created button folder. This sound will be triggered if the button is pressed in SoundBox GD.
 
