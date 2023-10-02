@@ -3,7 +3,7 @@ Welcome to the SoundBox GD wiki!
 ![FeatureImageAndroidSoundBoxGD](https://github.com/pokeparadox/SoundBoxGd/assets/816975/62f770b4-6950-4353-be5c-73a482fe8da3)
 
 # About
-SoundBox GD is a soundboard application with Twitch chat support which is configured using the file browser of the OS.
+SoundBox GD is a soundboard application with Twitch chat support (coming soon) which is configured using the file browser of the OS.
 
 
 # Usage
@@ -27,12 +27,14 @@ Copy an **mp3** or **wav** sound file into your newly created button folder. Thi
 Copy a **png** file, ideally with square dimensions, into your sound button folder. The button will automatically use the png as the icon and scale it. There is no resolution restriction but it is recommended to stay around the 128x128 range.
 
 ### Using a Twitch chat string
+**NOTE that Twitch integration needs more work so is currently disabled.**
 Create a new text file within your sound button folder and call it **twitch.txt**
 Edit the text file and write the text that you would like to be sent to the Twitch channel from your Twitch user using this button.
 * Provided you complete the OAuth login process in the settings menu, the chat text will be sent each time you press the button.
 * Note that this can also be used to send chat commands to Twitch by writing the command in the text file as you would type it in chat.
 
 ## Twitch chat integration
+**NOTE that Twitch integration needs more work so is currently disabled.**
 1. Press the **Menu** button (triple dots) in the top right corner.
 2. Type your Twitch channel into the text field.
 3. Check the **Login on startup** box and hit **Save**
